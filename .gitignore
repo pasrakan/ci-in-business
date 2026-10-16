@@ -27,3 +27,6 @@ uv.lock
 .vscode/
 .idea/
 *.swp
+
+# Summer 2027 instructor-only material: generator, truth file, solutions (never public)
+27S_instructor/
