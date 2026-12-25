@@ -8,7 +8,6 @@ Code and data for the course *Causal Inference for Business Decision Making*, Su
 |---|---|
 | [`27S/`](27S/) | The weekly notebooks. Each week's folder is posted before its session, from Week 3 (April 28, 2027) on. |
 | [`data/`](data/) | The final-project datasets (below). The data the notebooks read are added here together with the notebooks. |
-| `26S/`, `data/archive/` | Material from Summer 2026. It is no longer maintained, and you do not need it for this course. |
 
 Get everything with `git clone https://github.com/pasrakan/ci-in-business.git`, or with *Code → Download ZIP*. New material arrives every week, so run `git pull` (or download again) before each session.
 
